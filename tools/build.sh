@@ -9,7 +9,7 @@ for f in "$ROOT"/pack/assets/*/lang/ru_ru.json; do
 done
 [ -f "$ROOT/pack/pack.png" ] || python3 "$ROOT/tools/make_icon.py"
 mkdir -p "$ROOT/dist"
-OUT="$ROOT/dist/Ars Nouveau RU v$VERSION.zip"
+OUT="$ROOT/dist/Ars Nouveau RU.zip"
 rm -f "$ROOT"/dist/*.zip
 (cd "$ROOT/pack" && zip -qrX "$OUT" . -x '.*' -x '*/.*')
-echo "Собрано: $OUT"
+echo "Собрано: $OUT (версия $VERSION)"
