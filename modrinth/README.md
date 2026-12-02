@@ -13,9 +13,9 @@
 | License | на твой выбор (переводы обычно публикуют под CC BY-NC-SA 4.0 или ARR) |
 
 **Версия (Upload version):**
-- файл: `dist/Ars Nouveau RU v1.0.0.zip`
-- Version number: `1.0.0`
-- Version title: `1.0.0 — Ars Nouveau 5.14.0`
+- файл: `dist/Ars Nouveau RU v1.0.1.zip`
+- Version number: `1.0.1`
+- Version title: `1.0.1 — Ars Nouveau 5.14.0`
 - Loaders: **Minecraft** (для ресурспаков) · Game versions: **1.21.1**
 - Release channel: Release
 - Dependencies (необязательно, «optional»): Ars Nouveau и аддоны — чтобы пак показывался на их страницах в разделе зависимых проектов

@@ -5,6 +5,8 @@
   1. translations/<modid>.json   — наши строки и правки
   2. upstream/<modid>/ru_ru.json — перевод из репозитория мода (если use_upstream_ru)
 Набор и порядок ключей берутся из upstream/<modid>/en_us.json.
+В конец дописываются ключи из translations/<modid>.extra.json: ключи других
+версий мода и ключи, которые мод запрашивает, но забыл положить в en_us.json.
 Ключи без перевода попадают в отчёт и временно заполняются английским текстом.
 
 Запуск: tools/merge.py [modid ...]   (без аргументов — все моды)
@@ -51,11 +53,17 @@ def build(modid, cfg):
             fmt_warn.append(k)
         out[k] = t
     stale = sorted(set(ours) - set(en))
+    extra = load(ROOT / "translations" / f"{modid}.extra.json")
+    for k, t in extra.items():
+        if k in en:
+            print("    КЛЮЧ ИЗ extra УЖЕ ЕСТЬ В en_us:", k)
+        out.setdefault(k, t)
     dst = ROOT / "pack" / "assets" / modid / "lang" / "ru_ru.json"
     dst.parent.mkdir(parents=True, exist_ok=True)
     dst.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    done = len(out) - len(missing)
-    print(f"{cfg['name']:<34} {cfg['version']:<11} {done:>5}/{len(out):<5} без перевода: {len(missing)}")
+    done = len(en) - len(missing)
+    more = f"  (+{len(extra)} доп.)" if extra else ""
+    print(f"{cfg['name']:<34} {cfg['version']:<11} {done:>5}/{len(en):<5} без перевода: {len(missing)}{more}")
     for k in missing:
         print("    НЕТ ПЕРЕВОДА:", k)
     for k in fmt_warn:
