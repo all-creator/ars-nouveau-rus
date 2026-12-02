@@ -1,0 +1,11 @@
+{
+  "ars_nouveau.book_offset": "Сдвиг книги по Y: ",
+  "ars_nouveau.click_to_add": "Нажмите <ЛКМ>, чтобы добавить цвет в избранное.",
+  "ars_nouveau.gradient_color_2": "Необязательно. Нажмите <ПКМ>, чтобы удалить.",
+  "ars_nouveau.gradient_mode": "Режим градиента",
+  "ars_nouveau.particle.property.transparency": "Прозрачность",
+  "ars_nouveau.right_click_to_remove": "Нажмите <ПКМ>, чтобы удалить.",
+  "ars_nouveau.rotating_turret_aims": "Турель теперь нацелена на %s",
+  "ars_nouveau.solid_mode": "Режим однотонного цвета",
+  "ars_nouveau.transparency": "Прозрачность"
+}

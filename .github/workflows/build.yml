@@ -1,0 +1,47 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Падает, если есть непереведённые строки или сломанные плейсхолдеры
+      - name: Check translations
+        run: python3 tools/merge.py
+
+      - name: Check that pack/ is up to date
+        run: git diff --exit-code -- pack/
+
+      - name: Build resource pack
+        run: |
+          python3 tools/make_icon.py
+          bash tools/build.sh
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: resource-pack
+          path: |
+            dist/*.zip
+            dist/icon-512.png
+
+      - name: Publish GitHub release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/*.zip
+          generate_release_notes: true

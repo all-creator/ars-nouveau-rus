@@ -1,0 +1,68 @@
+{
+  "ars_nouveau": {
+    "name": "Ars Nouveau",
+    "version": "5.14.0",
+    "repo": "baileyholl/Ars-Nouveau",
+    "ref": "a4070672b58183e0a59dd86f3e20ad45dda07d24",
+    "en": "src/generated/resources/assets/ars_nouveau/lang/en_us.json",
+    "ru": "src/main/resources/assets/ars_nouveau/lang/ru_ru.json",
+    "use_upstream_ru": true,
+    "note": "Основа — официальный перевод из репозитория (PR #2296, 26.11.2026)"
+  },
+  "ars_additions": {
+    "name": "Ars Additions",
+    "version": "21.3.0",
+    "repo": "Jarva/Ars-Additions",
+    "ref": "91f102a90dc058cf40e4eac5a67a881e48b856b4",
+    "en": "src/generated/resources/assets/ars_additions/lang/en_us.json",
+    "ru": null,
+    "use_upstream_ru": false
+  },
+  "ars_creo": {
+    "name": "Ars Creo",
+    "version": "5.4.0",
+    "repo": "baileyholl/Ars-Creo",
+    "ref": "6a99d36fab441653478fc49de8f28164f0894eb2",
+    "en": "src/main/resources/assets/ars_creo/lang/en_us.json",
+    "ru": null,
+    "use_upstream_ru": false
+  },
+  "arseng": {
+    "name": "Ars Énergistique",
+    "version": "2.1.1-beta",
+    "repo": "62832/ArsEnergistique",
+    "ref": "7a5e2abb592a47e7ea958617806bd890dd2aa9e9",
+    "en": "src/generated/resources/assets/arseng/lang/en_us.json",
+    "ru": "src/main/resources/assets/arseng/lang/ru_ru.json",
+    "use_upstream_ru": true,
+    "note": "Основа — перевод из репозитория мода"
+  },
+  "ars_n_spells": {
+    "name": "Ars 'n Spells",
+    "version": "3.3.5",
+    "repo": "otectus/ars-n-spells",
+    "ref": "f25c379d5e0521821ab6e80a9f485ae41d4506a0",
+    "en": "src/main/resources/assets/ars_n_spells/lang/en_us.json",
+    "ru": null,
+    "use_upstream_ru": false
+  },
+  "arsdelight": {
+    "name": "Ars Nouveau's Flavors & Delight",
+    "version": "2.2.5",
+    "repo": "Minecraft-LightLand/Ars-Nouveau-Flavors-Delight",
+    "ref": "de9a0c429144e83b3b503a3d1ab15560f041d26f",
+    "en": "src/generated/resources/assets/arsdelight/lang/en_us.json",
+    "ru": null,
+    "use_upstream_ru": false
+  },
+  "ars_elemental": {
+    "name": "Ars Elemental",
+    "version": "0.7.11.3",
+    "repo": "Alexthw46/Ars-Elemental",
+    "ref": "4500e0ca27529cf3a53a60885a89946240f495f6",
+    "en": "src/generated/resources/assets/ars_elemental/lang/en_us.json",
+    "ru": "src/main/resources/assets/ars_elemental/lang/ru_ru.json",
+    "use_upstream_ru": false,
+    "note": "Перевод из репозитория неполный (≈390 строк на английском) и расходится с терминами основного мода — переведено заново, старый файл только для справки"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "block.ars_creo.starbuncle_wheel": "Колесо Звёздоуха",
+  "ars_creo.page1.starbuncle_wheel": "Создаёт крутящий момент для Create. Если поставить золотой блок перед колесом, его скорость (об/мин) увеличится.",
+  "ars_creo.page.behaviors": "Ars Creo добавляет особое поведение блокам Ars Nouveau на штуковинах Create, в том числе чародейским турелям и банкам для истока. «Простая чародейская турель» — применяет заклинание при взаимодействии со штуковиной. «Чародейская турель-хронометр» — применяет заклинание через заданный интервал. «Зачарованная чародейская турель» — применяет заклинание на каждом новом блоке, через который проходит. «Банка для истока» — турели на штуковине могут расходовать из неё исток.",
+  "itemGroup.ars_creo.general": "Ars Creo",
+  "ars_creo.display_source.turret.not_enough_space": "Недостаточно места ",
+  "ars_creo.display_source.turret.for_turret_status": "для статуса турели",
+  "ars_creo.display_source.turret.no_spell": "Заклинание не задано.",
+  "ars_creo.display_source.turret.spell_name": "Заклинание: %s",
+  "ars_creo.display_source.turret.spell": "%s",
+  "ars_creo.display_source.turret_target": "Чародейская турель",
+  "ars_creo.display_source.source_count": "Исток: %s",
+  "ars_creo.display_source.for_source_status": "для статуса истока",
+  "ars_creo.display_source.source_jar": "Количество истока",
+  "ars_creo.display_source.turret": "Заклинание",
+  "ars_creo.page1.ars_creo.display_link": "Передатчик информации можно прикрепить к «Банке для истока», чтобы выводить количество истока в ней, или к чародейской турели, чтобы выводить текущее заклинание на информационное табло.",
+  "ars_creo.page1.ars_creo.fluid_tank": "Зелья можно хранить в жидкостном баке Create и перекачивать между баками по трубам.",
+  "ars_creo.display_link": "Ars Creo: передатчик информации",
+  "ars_creo.fluid_tank": "Ars Creo: жидкостный бак"
+}
