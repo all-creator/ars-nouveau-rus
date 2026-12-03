@@ -64,5 +64,33 @@
     "ru": "src/main/resources/assets/ars_elemental/lang/ru_ru.json",
     "use_upstream_ru": false,
     "note": "Перевод из репозитория неполный (≈390 строк на английском) и расходится с терминами основного мода — переведено заново, старый файл только для справки"
+  },
+  "ars_ocultas": {
+    "name": "Ars Ocultas",
+    "version": "2.6.2",
+    "repo": "dphaldes/Ars-Ocultas",
+    "ref": "8190e1a5822f28092eba1859f17a0443e2ea602e",
+    "en": "src/generated/resources/assets/ars_ocultas/lang/en_us.json",
+    "ru": null,
+    "use_upstream_ru": false
+  },
+  "ars_controle": {
+    "name": "Ars Controle",
+    "version": "1.6.16",
+    "repo": "Vonr/Ars-Controle",
+    "ref": "84c26b01f53594e8c7ff3fc7e105f24e72c62437",
+    "en": "src/generated/resources/assets/ars_controle/lang/en_us.json",
+    "ru": "src/main/resources/assets/ars_controle/lang/ru_ru.json",
+    "use_upstream_ru": false,
+    "note": "ru_ru.json из репозитория (Crowdin) на 3/4 английский и машинный, переведено заново"
+  },
+  "elixirum": {
+    "name": "Ars Elixirum",
+    "version": "0.2.2",
+    "jar": "https://cdn.modrinth.com/data/oYe4cXFm/versions/BWFdlSBY/elixirum-neoforge-1.21.1-0.2.2.jar",
+    "en": "assets/elixirum/lang/en_us.json",
+    "ru": null,
+    "use_upstream_ru": false,
+    "note": "Исходники закрыты, строки взяты из jar с Modrinth"
   }
 }

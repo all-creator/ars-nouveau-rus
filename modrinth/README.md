@@ -6,7 +6,7 @@
 |---|---|
 | Name | `Ars Nouveau: Русский перевод` |
 | URL (slug) | `ars-nouveau-rus` *(`ars-nouveau-ru-translation` уже занят)* |
-| Summary | `Полный русский перевод Ars Nouveau и аддонов: Ars Elemental, Ars Additions, Ars 'n Spells, Ars Creo, Ars Énergistique, Flavors & Delight. Единые термины, документация в книге переведена.` |
+| Summary | `Полный русский перевод Ars Nouveau и аддонов: Ars Elemental, Ars 'n Spells, Ars Elixirum, Ars Additions, Ars Controle, Flavors & Delight и других. Единые термины, книга переведена.` |
 | Icon | `dist/icon-512.png` |
 | Categories | Features: **Locale** · Categories: **Modded** |
 | Environment | Client-side |
@@ -14,10 +14,10 @@
 
 **Версия (Upload version):**
 - файл: `dist/Ars Nouveau RU.zip`
-- Version number: `1.0.1`
-- Version title: `1.0.1 — Ars Nouveau 5.14.0`
+- Version number: `1.1.0`
+- Version title: `1.1.0 — Ars Nouveau 5.14.0`
 - Loaders: **Minecraft** (для ресурспаков) · Game versions: **1.21.1**
 - Release channel: Release
 - Dependencies (необязательно, «optional»): Ars Nouveau и аддоны — чтобы пак показывался на их страницах в разделе зависимых проектов
 
-Описание проекта (Description) — содержимое [description.md](description.md).
+Описание проекта (Description) — содержимое [description.md](description.md). Оно повторяет README.md без ссылки на DEVELOPMENT.md: при изменении README обновите и его.
