@@ -7,7 +7,8 @@
     "en": "src/generated/resources/assets/ars_nouveau/lang/en_us.json",
     "ru": "src/main/resources/assets/ars_nouveau/lang/ru_ru.json",
     "use_upstream_ru": true,
-    "note": "Основа — официальный перевод из репозитория (PR #2296, 26.11.2026)"
+    "note": "Официальный перевод (PR #2296) уже входит в мод; в пак кладём только свои строки — ассеты Ars Nouveau нельзя распространять без разрешения автора",
+    "upstream_ru_in_jar": true
   },
   "ars_additions": {
     "name": "Ars Additions",
@@ -91,6 +92,7 @@
     "en": "assets/elixirum/lang/en_us.json",
     "ru": null,
     "use_upstream_ru": false,
-    "note": "Исходники закрыты, строки взяты из jar с Modrinth"
+    "note": "Исходники закрыты, строки взяты из jar с Modrinth. Лицензия Obscuria (OML) не разрешает публиковать перевод без письменного разрешения автора — в публичный архив не входит, пока разрешения нет (поставить publish: true)",
+    "publish": false
   }
 }

@@ -4,6 +4,9 @@
 Приоритет источников (от высшего к низшему):
   1. translations/<modid>.json   — наши строки и правки
   2. upstream/<modid>/ru_ru.json — перевод из репозитория мода (если use_upstream_ru)
+Если у мода стоит "upstream_ru_in_jar": true, строки из upstream/ru_ru.json в пак
+не пишутся: они уже есть в самом моде, а его ассеты нельзя распространять.
+В пак попадают только наши строки, но проверяется покрытие всех ключей.
 Набор и порядок ключей берутся из upstream/<modid>/en_us.json.
 В конец дописываются ключи из translations/<modid>.extra.json: ключи других
 версий мода и ключи, которые мод запрашивает, но забыл положить в en_us.json.
@@ -39,11 +42,14 @@ def build(modid, cfg):
     up = load(ROOT / "upstream" / modid / "ru_ru.json") if cfg.get("use_upstream_ru") else {}
     ours = load(ROOT / "translations" / f"{modid}.json")
     out, missing, fmt_warn = {}, [], []
+    skip_up = cfg.get("upstream_ru_in_jar", False)
+    from_up = set()
     for k, v in en.items():
         if k in ours:
             t = ours[k]
         elif k in up:
             t = up[k]
+            from_up.add(k)
         elif not re.search(r"[A-Za-z]", v):
             t = v  # пустые строки, «%s» и т.п.
         else:
@@ -53,6 +59,9 @@ def build(modid, cfg):
             fmt_warn.append(k)
         out[k] = t
     stale = sorted(set(ours) - set(en))
+    total = len(out)
+    if skip_up:
+        out = {k: t for k, t in out.items() if k not in from_up}
     extra = load(ROOT / "translations" / f"{modid}.extra.json")
     for k, t in extra.items():
         if k in en:
@@ -63,6 +72,8 @@ def build(modid, cfg):
     dst.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     done = len(en) - len(missing)
     more = f"  (+{len(extra)} доп.)" if extra else ""
+    if skip_up:
+        more += f"  [в пак: {total - len(from_up)}, остальное есть в моде]"
     print(f"{cfg['name']:<34} {cfg['version']:<11} {done:>5}/{len(en):<5} без перевода: {len(missing)}{more}")
     for k in missing:
         print("    НЕТ ПЕРЕВОДА:", k)
